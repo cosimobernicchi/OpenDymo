@@ -21,7 +21,7 @@ OpenDymo è un editor di etichette per Linux, scritto in Rust, con interfaccia i
 ### Stampanti provate
 
 - **DYMO LabelWriter 450 Duo:** stampa Address e nastri D1 confermata dal proprietario; prove effettuate con nastro da 12 e 24 mm, etichetta 99012 e un formato Address standard non specificato.
-- **DYMO LabelManager PnP:** stampa confermata dal proprietario dopo la sostituzione della batteria. Il taglio è manuale; la larghezza del nastro della prova non è stata indicata.
+- **DYMO LabelManager PnP:** stampa confermata  Il taglio è manuale; 
 
 Non tutti i formati sono stati provati fisicamente. La stampa verticale e la lettura dei codici con uno scanner non sono ancora state confermate fisicamente. Altri modelli non sono dichiarati supportati.
 
@@ -52,7 +52,7 @@ OpenDymo is a Linux label editor written in Rust, with an Italian and English in
 ### Tested printers
 
 - **DYMO LabelWriter 450 Duo:** Address and D1 tape printing confirmed by the owner; tests used 12 and 24 mm tape, 99012 labels and an unspecified standard Address stock.
-- **DYMO LabelManager PnP:** printing confirmed by the owner after battery replacement. Cutting is manual; the tape width used in that test was not specified.
+- **DYMO LabelManager PnP:** printing confirmed . Cutting is manual
 
 Not all media have been physically tested. Vertical printing and barcode readability with a scanner have not yet been physically confirmed. Other models are not claimed to be supported.
 
