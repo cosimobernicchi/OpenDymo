@@ -31,6 +31,8 @@ L'app richiede CUPS, il driver adatto e una coda configurata. I driver non sono 
 
 Lo sviluppo e le prove hardware sono attualmente limitati alla 450 Duo e alla LabelManager PnP perché sono le stampanti a disposizione del progetto. Ogni altro modello richiede un lavoro di supporto e verifiche dedicate: la presenza di un driver CUPS non ne garantisce la compatibilità con OpenDymo.
 
+In prospettiva, altre stampanti DYMO che utilizzano etichette Address e dispongono di un driver CUPS potrebbero essere candidate al supporto. È un'ipotesi da verificare caso per caso: la versione attuale non seleziona questi modelli e possono essere necessari adattamenti a formato, risoluzione e margini di stampa.
+
 Sono benvenuti contributi al codice, traduzioni, segnalazioni e prove su altre configurazioni. Sono gradite anche proposte di prestito di stampanti per sviluppare e verificare il supporto ad altri modelli. Per parlarne, [apri una issue su GitHub](https://github.com/cosimobernicchi/OpenDymo/issues) indicando il modello e come vorresti contribuire.
 
 ## English
@@ -59,6 +61,8 @@ The app requires CUPS, a suitable driver and a configured queue. Drivers are not
 ### Contributing and support for other printers
 
 Development and hardware testing are currently limited to the 450 Duo and LabelManager PnP because these are the printers available to the project. Every other model needs dedicated implementation and testing: having a CUPS driver does not guarantee compatibility with OpenDymo.
+
+In the future, other DYMO printers using Address labels and having a CUPS driver could be candidates for support. This is a hypothesis to be checked model by model: the current version does not select these models, and media size, resolution and print margins may require adaptations.
 
 Code contributions, translations, reports and testing on other configurations are welcome. Offers to lend printers for developing and testing support for other models are welcome too. To discuss a contribution, [open a GitHub issue](https://github.com/cosimobernicchi/OpenDymo/issues) with the model and how you would like to help.
 
