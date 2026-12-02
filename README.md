@@ -1,6 +1,6 @@
 # OpenDymo
 
-**[⬇ OpenDymo 1.0.0-beta.1 — Linux x86_64](https://github.com/cosimobernicchi/OpenDymo/releases/download/v1.0.0-beta.1/opendymo-1.0.0-beta.1-linux-x86_64.tar.gz)** · [Installazione / Installation](INSTALLAZIONE.md) · [SHA-256](https://github.com/cosimobernicchi/OpenDymo/releases/download/v1.0.0-beta.1/opendymo-1.0.0-beta.1-linux-x86_64.tar.gz.sha256) · [Release notes / Note di rilascio](https://github.com/cosimobernicchi/OpenDymo/releases/tag/v1.0.0-beta.1)
+**[⬇ OpenDymo 1.0.0-beta.2 — Linux x86_64](https://github.com/cosimobernicchi/OpenDymo/releases/download/v1.0.0-beta.2/opendymo-1.0.0-beta.2-linux-x86_64.tar.gz)** · [Installazione / Installation](INSTALLAZIONE.md) · [SHA-256](https://github.com/cosimobernicchi/OpenDymo/releases/download/v1.0.0-beta.2/opendymo-1.0.0-beta.2-linux-x86_64.tar.gz.sha256) · [Release notes / Note di rilascio](https://github.com/cosimobernicchi/OpenDymo/releases/tag/v1.0.0-beta.2)
 
 [Italiano](#italiano) · [English](#english) · [Installazione / Installation](INSTALLAZIONE.md) · [GPL-3.0](LICENSE)
 
@@ -83,5 +83,7 @@ Anteprime generate offline dalla versione privata 1.1.0-beta.13, con dati dimost
 ![Rubrica con dati dimostrativi / Address book with sample data](docs/screenshots/address-book.png)
 
 ## License / Licenza
+
+Copyright © 2026 cosimobernicchi and OpenDymo contributors.
 
 OpenDymo: GPL-3.0-only. Third-party components retain their own licenses and notices; see [THIRD_PARTY.md](THIRD_PARTY.md).

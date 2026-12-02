@@ -22,11 +22,6 @@ pub fn font(bold: bool) -> &'static FontArc {
     }
 }
 
-#[cfg(test)]
-pub fn tape_print_height_mm(height_mm: f32) -> f32 {
-    crate::printer_model::PrinterModel::Duo.print_height_mm(height_mm)
-}
-
 pub fn object_font(object: &TextObject) -> Result<FontArc, String> {
     if object.font_family.is_none() && !object.italic {
         return Ok(font(object.bold).clone());

@@ -417,12 +417,9 @@ impl Editor {
                 .parent()
                 .and_then(|p| p.parent())
                 .map(|p| p.join("setup-printers.sh"));
-            let helper = installed.filter(|p| p.is_file()).unwrap_or_else(|| {
-                PathBuf::from(concat!(
-                    env!("CARGO_MANIFEST_DIR"),
-                    "/scripts/setup_printers.sh"
-                ))
-            });
+            let helper = installed
+                .filter(|p| p.is_file())
+                .unwrap_or_else(|| PathBuf::from("scripts/setup_printers.sh"));
             if !helper.is_file() {
                 return Err(crate::i18n::text(
                     "Helper configurazione non trovato: reinstalla il pacchetto completo",

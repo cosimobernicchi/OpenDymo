@@ -7,9 +7,9 @@ Il pacchetto è per Linux x86_64, compilato su CachyOS/Arch; non è garantita la
 Scaricare il pacchetto e il checksum nella stessa cartella, quindi:
 
 ```bash
-sha256sum -c opendymo-1.0.0-beta.1-linux-x86_64.tar.gz.sha256
-tar -xzf opendymo-1.0.0-beta.1-linux-x86_64.tar.gz
-cd opendymo-1.0.0-beta.1-linux-x86_64
+sha256sum -c opendymo-1.0.0-beta.2-linux-x86_64.tar.gz.sha256
+tar -xzf opendymo-1.0.0-beta.2-linux-x86_64.tar.gz
+cd opendymo-1.0.0-beta.2-linux-x86_64
 ./install.sh
 ```
 

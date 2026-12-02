@@ -29,24 +29,7 @@ static LANGUAGE: AtomicU8 = AtomicU8::new(0);
 pub fn set(language: Language) {
     LANGUAGE.store(u8::from(language == Language::English), Ordering::Relaxed);
 }
-#[cfg(test)]
-thread_local! { static TEST_LANGUAGE: std::cell::Cell<Option<bool>> = const { std::cell::Cell::new(None) }; }
-#[cfg(test)]
-pub fn with_language<T>(language: Language, run: impl FnOnce() -> T) -> T {
-    struct Reset(Option<bool>);
-    impl Drop for Reset {
-        fn drop(&mut self) {
-            TEST_LANGUAGE.with(|v| v.set(self.0));
-        }
-    }
-    let _reset = Reset(TEST_LANGUAGE.with(|v| v.replace(Some(language == Language::English))));
-    run()
-}
 pub fn is_english() -> bool {
-    #[cfg(test)]
-    if let Some(value) = TEST_LANGUAGE.with(|v| v.get()) {
-        return value;
-    }
     LANGUAGE.load(Ordering::Relaxed) == 1
 }
 pub fn text(key: &str) -> &str {
