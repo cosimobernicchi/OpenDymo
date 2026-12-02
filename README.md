@@ -34,6 +34,22 @@ Not all media have been physically tested. Vertical printing and barcode readabi
 
 The app requires CUPS, a suitable driver and a configured queue. Drivers are not bundled: the installer can offer to install them from configured system repositories; see [Installation](INSTALLAZIONE.md). Change the interface language under **View → Lingua / Language**.
 
+## Schermate / Screenshots
+
+Anteprime generate offline dalla versione privata 1.1.0-beta.13, con dati dimostrativi; alcuni dettagli differiscono dalla beta pubblica attuale. / Offline-rendered previews from private version 1.1.0-beta.13, using sample data; some details differ from the current public beta.
+
+**Editor etichette Address / Address label editor**
+
+![Editor Address / Address editor](docs/screenshots/address.png)
+
+**Editor nastro D1 / D1 tape editor**
+
+![Editor nastro D1 / D1 tape editor](docs/screenshots/tape.png)
+
+**Rubrica italiana / Italian address book**
+
+![Rubrica con dati dimostrativi / Address book with sample data](docs/screenshots/address-book.png)
+
 ## License / Licenza
 
 OpenDymo: GPL-3.0-only. Third-party components retain their own licenses and notices; see [THIRD_PARTY.md](THIRD_PARTY.md).
