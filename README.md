@@ -10,6 +10,14 @@ OpenDymo è un editor di etichette per Linux, scritto in Rust, con interfaccia i
 
 **Progetto indipendente:** OpenDymo non è affiliato, associato, autorizzato, approvato o sponsorizzato da DYMO o dai suoi titolari. DYMO e i nomi dei prodotti appartengono ai rispettivi proprietari e sono usati per indicare la compatibilità.
 
+### Cosa puoi fare
+
+- Creare etichette Address e nastri D1, scegliere formato, dimensioni e orientamento e adattare automaticamente la lunghezza del nastro.
+- Comporre etichette con testo modificabile direttamente sul foglio, font, immagini PNG/JPEG, codici QR e barcode Code128, Code39, EAN-13 ed EAN-8.
+- Salvare e riaprire progetti `.opendymo`, organizzare gli oggetti su più livelli e controllare l'anteprima prima della stampa.
+- Gestire una rubrica locale italiana, importare o esportare contatti CSV e stampare più indirizzi su etichette Address.
+- Stampare più copie tramite CUPS; sulle 450 Duo Tape è previsto il taglio tra le copie, mentre sulla PnP il taglio è manuale. L'app può mostrare la carica comunicata dalla PnP quando l'accesso è abilitato.
+
 ### Stampanti provate
 
 - **DYMO LabelWriter 450 Duo:** stampa Address e nastri D1 confermata dal proprietario; prove effettuate con nastro da 12 e 24 mm, etichetta 99012 e un formato Address standard non specificato.
@@ -19,11 +27,25 @@ Non tutti i formati sono stati provati fisicamente. La stampa verticale e la let
 
 L'app richiede CUPS, il driver adatto e una coda configurata. I driver non sono inclusi: l'installer può proporre l'installazione dai repository configurati del sistema; vedere [Installazione](INSTALLAZIONE.md). L'interfaccia si può cambiare da **Visualizza → Lingua / Language**.
 
+### Collaborare e supportare altre stampanti
+
+Lo sviluppo e le prove hardware sono attualmente limitati alla 450 Duo e alla LabelManager PnP perché sono le stampanti a disposizione del progetto. Ogni altro modello richiede un lavoro di supporto e verifiche dedicate: la presenza di un driver CUPS non ne garantisce la compatibilità con OpenDymo.
+
+Sono benvenuti contributi al codice, traduzioni, segnalazioni e prove su altre configurazioni. Sono gradite anche proposte di prestito di stampanti per sviluppare e verificare il supporto ad altri modelli. Per parlarne, [apri una issue su GitHub](https://github.com/cosimobernicchi/OpenDymo/issues) indicando il modello e come vorresti contribuire.
+
 ## English
 
 OpenDymo is a Linux label editor written in Rust, with an Italian and English interface and CUPS printing. It supports text, images, QR codes and barcodes, saved projects and a local address book. Address-book formatting is Italian and address-book printing is limited to Address labels.
 
 **Independent project:** OpenDymo is not affiliated with, associated with, authorized, endorsed or sponsored by DYMO or its owners. DYMO and product names belong to their respective owners and are used solely to indicate compatibility.
+
+### Features
+
+- Create Address labels and D1 tapes, select media size and orientation, and automatically adjust tape length.
+- Compose labels with on-canvas text editing, fonts, PNG/JPEG images, QR codes and Code128, Code39, EAN-13 and EAN-8 barcodes.
+- Save and reopen `.opendymo` projects, arrange objects in layers and review the preview before printing.
+- Manage a local Italian address book, import or export CSV contacts, and print multiple addresses on Address labels.
+- Print multiple copies through CUPS; the 450 Duo Tape can cut between copies, while the PnP is manually cut. The app can show the charge reported by the PnP when access is enabled.
 
 ### Tested printers
 
@@ -33,6 +55,12 @@ OpenDymo is a Linux label editor written in Rust, with an Italian and English in
 Not all media have been physically tested. Vertical printing and barcode readability with a scanner have not yet been physically confirmed. Other models are not claimed to be supported.
 
 The app requires CUPS, a suitable driver and a configured queue. Drivers are not bundled: the installer can offer to install them from configured system repositories; see [Installation](INSTALLAZIONE.md). Change the interface language under **View → Lingua / Language**.
+
+### Contributing and support for other printers
+
+Development and hardware testing are currently limited to the 450 Duo and LabelManager PnP because these are the printers available to the project. Every other model needs dedicated implementation and testing: having a CUPS driver does not guarantee compatibility with OpenDymo.
+
+Code contributions, translations, reports and testing on other configurations are welcome. Offers to lend printers for developing and testing support for other models are welcome too. To discuss a contribution, [open a GitHub issue](https://github.com/cosimobernicchi/OpenDymo/issues) with the model and how you would like to help.
 
 ## Schermate / Screenshots
 
