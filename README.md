@@ -1,6 +1,6 @@
 # OpenDymo
 
-**[⬇ OpenDymo 1.0.0-beta.1 — Linux x86_64](https://github.com/cosimobernicchi/OpenDymo/raw/refs/heads/main/releases/opendymo-1.0.0-beta.1-linux-x86_64.tar.gz)** · [Installazione / Installation](INSTALLAZIONE.md) · [SHA-256](releases/opendymo-1.0.0-beta.1-linux-x86_64.tar.gz.sha256)
+**[⬇ OpenDymo 1.0.0-beta.1 — Linux x86_64](https://github.com/cosimobernicchi/OpenDymo/releases/download/v1.0.0-beta.1/opendymo-1.0.0-beta.1-linux-x86_64.tar.gz)** · [Installazione / Installation](INSTALLAZIONE.md) · [SHA-256](https://github.com/cosimobernicchi/OpenDymo/releases/download/v1.0.0-beta.1/opendymo-1.0.0-beta.1-linux-x86_64.tar.gz.sha256) · [Release notes / Note di rilascio](https://github.com/cosimobernicchi/OpenDymo/releases/tag/v1.0.0-beta.1)
 
 [Italiano](#italiano) · [English](#english) · [Installazione / Installation](INSTALLAZIONE.md) · [GPL-3.0](LICENSE)
 
